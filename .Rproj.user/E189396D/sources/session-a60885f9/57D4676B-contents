@@ -1,0 +1,84 @@
+
+---
+title: "Storefront Design & Customer Experience"
+subtitle: "Shopify Store Analysis – Cabañas Campeche"
+author: "Carmen Lia Jimenez Rodriguez"
+date: today
+format:
+  html:
+    theme:
+      light: cosmo
+    toc: true
+    toc-location: left
+    toc-title: "Contents"
+    number-sections: true
+    smooth-scroll: true
+    page-layout: full
+    embed-resources: true
+    title-block-banner: "#2F5D50"
+    css: styles.css
+editor: visual
+
+---
+
+# Executive Summary
+
+
+> **Course:** E-Commerce and Omnichannel Retailing
+> **Assignment:** ITP-W07 Shopify Store – Assignment 5
+> **Store:** Cabañas Campeche
+> **Platform:** Shopify
+
+This report presents the improvements made to the Cabañas Campeche Shopify storefront to enhance its design and customer experience. The objective was to create a visually appealing, easy-to-navigate website that helps visitors discover cabin options and move naturally toward making a reservation.
+
+#  Homepage Improvement
+
+The homepage was redesigned to create a welcoming first impression for visitors. A large hero banner with a high-quality image highlights the natural beauty of Cabañas Campeche, while a clear headline and call-to-action button encourage users to explore the available cabins. The navigation menu was also organized into Romantic Cabins, Family Cabins, and Luxury Cabins, making it easier for visitors to browse the website.
+
+![**Figure 1.** Homepage of the Cabañas Campeche Shopify storefront.](images/homepage.png){fig-align="center" width="95%"}
+
+
+# ️ Product Page Improvements
+
+Each cabin page provides visitors with detailed information to support their booking decision. The pages include large, high-quality photographs, pricing, descriptive information, and clear booking buttons. These improvements help build trust and allow customers to compare cabin options before making a reservation.
+
+## Product Page 1
+
+![**Figure 2.** Product page for Dalia Cabin.](images/product1.png){fig-align="center" width="90%"}
+
+## Product Page 2
+
+![**Figure 3.** Product page for Cabin 1.](images/product2.png){fig-align="center" width="90%"}
+
+
+# ️ Collection Page Improvement
+
+The collection page presents multiple cabins in a clean and organized layout, allowing visitors to compare accommodation options quickly. Organizing cabins by category improves navigation and helps customers find the most suitable option based on their travel needs.
+
+![**Figure 4.** Featured Cabins collection page.](images/collection.png){fig-align="center" width="95%"}
+
+# Customer Experience Improvements
+
+The storefront was improved by implementing several features that create a better customer experience:
+
+- Added a visually appealing homepage with a large hero banner and a clear call-to-action button.
+- Organized cabins into categories such as Romantic Cabins, Family Cabins, and Luxury Cabins for easier navigation.
+- Included detailed product pages with high-quality images, pricing, and descriptions to help visitors make informed decisions.
+
+
+#  Customer Journey Reflection
+
+A visitor begins on the homepage, where the hero banner immediately introduces the business and encourages exploration. From there, the navigation menu guides customers to different cabin categories based on their preferences. Visitors can browse the available cabins, compare options on the collection page, and open individual cabin pages to view detailed descriptions, pricing, and images before deciding to make a reservation. This simple and organized journey creates a smooth and enjoyable user experience.
+
+#  CPP Farm Store Application
+
+Although this storefront was created for Cabañas Campeche, many of the same design principles can be applied to the CPP Farm Store. A visually appealing homepage, intuitive navigation, high-quality images, informative product pages, and organized collections help customers quickly understand what a business offers and make confident purchasing decisions. Applying these principles would improve the customer experience and increase the effectiveness of the CPP Farm Store's online storefront.
+
+#  Appendix
+
+## GitHub Pages
+
+
+
+## GitHub Repository
+
